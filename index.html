@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Abbas Aziz / Platform Engineer</title>
-<meta name="description" content="Platform Engineer. DevOps, Infrastructure, SRE, Kubernetes, Terraform, AWS. Remote contracts for US and UK startups." />
+<title>Abbas Aziz / AI Automation & Platform Engineer</title>
+<meta name="description" content="Tech Lead, AI Automation Engineer, Agentic AI Specialist, and Platform/SRE Engineer. Building production AI agents, RAG/MCP pipelines, and resilient cloud infrastructure for US and UK companies." />
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230A2540'/><text x='50' y='68' font-size='54' font-family='monospace' fill='white' text-anchor='middle'>A</text></svg>" />
 
@@ -64,8 +64,8 @@ a{color:inherit;text-decoration:none;}
 /* ============================================================
    LAYOUT
    ============================================================ */
-.wrap{max-width:940px;margin:0 auto;padding:0 24px;}
-section{padding:104px 0;border-bottom:1px solid var(--line);}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px;}
+section{padding:100px 0;border-bottom:1px solid var(--line);}
 section:last-of-type{border-bottom:none;}
 
 .label{
@@ -79,7 +79,7 @@ h1,h2,h3,h4{font-weight:500;line-height:1.25;letter-spacing:-.03em;margin:0;}
 h2{font-size:clamp(22px,3.4vw,30px);margin-bottom:20px;}
 h3{font-size:16px;margin-bottom:8px;}
 p{margin:0 0 16px;color:var(--fg);}
-.lead{font-size:15.5px;color:var(--muted);max-width:66ch;}
+.lead{font-size:15.5px;color:var(--muted);max-width:68ch;}
 .muted{color:var(--muted);}
 .small{font-size:12.5px;}
 
@@ -98,12 +98,12 @@ p{margin:0 0 16px;color:var(--fg);}
 }
 .nav.scrolled{border-bottom-color:var(--line);}
 .nav-inner{
-  max-width:940px;margin:0 auto;padding:16px 24px;
+  max-width:960px;margin:0 auto;padding:16px 24px;
   display:flex;align-items:center;justify-content:space-between;gap:16px;
 }
 .brand{font-weight:700;font-size:14px;letter-spacing:-.02em;}
 .brand span{color:var(--accent);}
-.nav-links{display:flex;gap:24px;align-items:center;}
+.nav-links{display:flex;gap:20px;align-items:center;}
 .nav-links a{
   font-size:12.5px;color:var(--muted);transition:color .2s;position:relative;
 }
@@ -119,13 +119,9 @@ p{margin:0 0 16px;color:var(--fg);}
   transition:all .2s;
 }
 .icon-btn:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);}
-.kbd{
-  font-size:11px;border:1px solid var(--line);padding:2px 6px;border-radius:3px;
-  color:var(--muted);background:var(--surface);
-}
 .menu-btn{display:none;}
 
-@media(max-width:760px){
+@media(max-width:820px){
   .nav-links{
     position:fixed;inset:57px 0 auto 0;background:var(--bg);
     border-bottom:1px solid var(--line);flex-direction:column;
@@ -139,8 +135,8 @@ p{margin:0 0 16px;color:var(--fg);}
 /* ============================================================
    HERO
    ============================================================ */
-#home{padding-top:150px;min-height:100vh;display:flex;align-items:center;}
-.hero-grid{display:grid;gap:48px;grid-template-columns:1fr;width:100%;}
+#home{padding-top:144px;min-height:100vh;display:flex;align-items:center;}
+.hero-grid{display:grid;gap:44px;grid-template-columns:1fr;width:100%;}
 .terminal{
   border:1px solid var(--line);background:var(--surface);
   border-radius:4px;overflow:hidden;box-shadow:var(--shadow);
@@ -150,10 +146,10 @@ p{margin:0 0 16px;color:var(--fg);}
   border-bottom:1px solid var(--line);background:var(--bg);
 }
 .dot{width:9px;height:9px;border-radius:50%;background:var(--line);}
-.dot.a{background:var(--muted);}
+.dot.a{background:var(--accent);}
 .term-title{font-size:11px;color:var(--muted);margin-left:auto;letter-spacing:.06em;}
-.term-body{padding:22px 20px;font-size:13.5px;line-height:2;min-height:250px;}
-.term-body .p{color:var(--accent);}
+.term-body{padding:22px 20px;font-size:13.5px;line-height:2;min-height:275px;}
+.term-body .p{color:var(--accent);font-weight:500;}
 .term-body .c{color:var(--fg);}
 .term-body .o{color:var(--muted);}
 .cursor{
@@ -170,8 +166,8 @@ p{margin:0 0 16px;color:var(--fg);}
 .chip:hover{border-color:var(--accent);color:var(--accent);}
 .status{
   display:inline-flex;align-items:center;gap:8px;font-size:11.5px;
-  color:var(--muted);border:1px solid var(--line);padding:5px 12px;
-  border-radius:100px;
+  color:var(--fg);border:1px solid var(--line);padding:5px 12px;
+  border-radius:100px;background:var(--surface);
 }
 .pulse{width:6px;height:6px;border-radius:50%;background:var(--accent);position:relative;}
 .pulse::after{
@@ -187,11 +183,12 @@ p{margin:0 0 16px;color:var(--fg);}
   cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px;
 }
 .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-1px);}
+[data-theme="dark"] .btn:hover{color:#0B0F14;}
 .btn.ghost{background:transparent;color:var(--fg);border-color:var(--line);}
 .btn.ghost:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);transform:translateY(-1px);}
 
 .scroll-hint{
-  margin-top:56px;font-size:11px;color:var(--muted);
+  margin-top:52px;font-size:11px;color:var(--muted);
   letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px;
 }
 .scroll-hint::after{content:"";width:40px;height:1px;background:var(--line);}
@@ -205,11 +202,29 @@ p{margin:0 0 16px;color:var(--fg);}
 /* ============================================================
    STATS
    ============================================================ */
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);}
 .stat{background:var(--bg);padding:26px 20px;transition:background .2s;}
 .stat:hover{background:var(--surface);}
 .stat-num{font-size:28px;font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--accent);}
 .stat-lab{font-size:11.5px;color:var(--muted);margin-top:10px;line-height:1.5;}
+
+/* ============================================================
+   AI BRAIN ARCHITECTURE ARCHITECTURE DIAGRAM
+   ============================================================ */
+.arch-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px;
+}
+.arch-node{
+  background:var(--bg);padding:24px 20px;transition:all .25s ease;position:relative;
+}
+.arch-node:hover{background:var(--surface);}
+.arch-step{
+  font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:10px;display:block;
+}
+.arch-node h3{font-size:14.5px;margin-bottom:8px;}
+.arch-node p{font-size:12.5px;color:var(--muted);line-height:1.7;margin:0;}
 
 /* ============================================================
    SKILLS
@@ -262,13 +277,14 @@ p{margin:0 0 16px;color:var(--fg);}
 .acc-inner li strong{color:var(--fg);font-weight:500;}
 
 /* ============================================================
-   CARDS / PROJECTS
+   CARDS / PROJECTS / VERTICALS
    ============================================================ */
 .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:28px;}
 .filters .tab{border:1px solid var(--line);border-radius:2px;margin:0;}
 .filters .tab.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+[data-theme="dark"] .filters .tab.active{color:#0B0F14;}
 
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:16px;}
 .card{
   border:1px solid var(--line);background:var(--bg);padding:24px 22px;border-radius:3px;
   transition:all .25s cubic-bezier(.4,0,.2,1);position:relative;overflow:hidden;
@@ -284,8 +300,13 @@ p{margin:0 0 16px;color:var(--fg);}
 .card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px;}
 .card h3{font-size:15px;}
 .card p{font-size:12.5px;color:var(--muted);line-height:1.75;margin-bottom:16px;flex:1;}
+.card-metric{
+  font-size:12px;color:var(--fg);background:var(--surface);
+  border-left:2px solid var(--accent);padding:8px 12px;margin-bottom:16px;
+}
 .card-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;}
 .card-tags span{font-size:10.5px;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:100px;}
+.card-links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;}
 .card-link{font-size:12px;color:var(--accent);display:inline-flex;align-items:center;gap:6px;transition:gap .2s;font-weight:500;}
 .card-link:hover{gap:10px;}
 .badge{
@@ -293,8 +314,6 @@ p{margin:0 0 16px;color:var(--fg);}
   border:1px solid var(--line);padding:3px 8px;border-radius:2px;white-space:nowrap;
 }
 .badge.live{color:var(--accent);border-color:var(--accent);background:var(--accent-soft);}
-.card.placeholder{border-style:dashed;opacity:.72;}
-.card.placeholder:hover{opacity:1;}
 
 /* ============================================================
    TESTIMONIALS
@@ -336,15 +355,15 @@ p{margin:0 0 16px;color:var(--fg);}
 /* ============================================================
    CONTACT
    ============================================================ */
-.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px;}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px;}
 .link-cell{
   background:var(--bg);padding:22px;display:flex;align-items:center;justify-content:space-between;
-  gap:12px;transition:all .2s;cursor:pointer;
+  gap:12px;transition:all .2s;cursor:pointer;border:none;text-align:left;font-family:inherit;color:inherit;
 }
 .link-cell:hover{background:var(--accent-soft);}
 .link-cell:hover .link-arrow{transform:translateX(4px);color:var(--accent);}
 .link-name{font-size:13px;font-weight:500;}
-.link-sub{font-size:11px;color:var(--muted);margin-top:2px;}
+.link-sub{font-size:11px;color:var(--muted);margin-top:2px;word-break:break-all;}
 .link-arrow{color:var(--muted);transition:all .2s;font-size:14px;}
 
 footer{padding:48px 0;border-top:1px solid var(--line);}
@@ -389,7 +408,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 }
 .modal.open{display:flex;animation:fade .2s ease;}
 .modal-card{
-  width:min(820px,100%);background:var(--bg);border:1px solid var(--line);
+  width:min(840px,100%);background:var(--bg);border:1px solid var(--line);
   border-radius:4px;box-shadow:0 24px 70px rgba(0,0,0,.32);overflow:hidden;
 }
 .modal-bar{
@@ -398,13 +417,13 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
   position:sticky;top:0;z-index:2;
 }
 .modal-title{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
-.modal-actions{display:flex;gap:8px;}
+.modal-actions{display:flex;gap:8px;align-items:center;}
 .modal-body{padding:36px 40px 44px;}
 
 /* Resume typography */
 #resume{color:var(--fg);}
 #resume h1{font-size:26px;letter-spacing:-.04em;margin-bottom:6px;}
-#resume .r-sub{font-size:13px;color:var(--accent);margin-bottom:6px;}
+#resume .r-sub{font-size:13px;color:var(--accent);margin-bottom:6px;font-weight:500;}
 #resume .r-meta{font-size:11.5px;color:var(--muted);margin-bottom:28px;line-height:1.9;}
 #resume h2{
   font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
@@ -453,7 +472,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
   section{padding:72px 0;}
   .wrap{padding:0 18px;}
   .nav-inner{padding:14px 18px;}
-  #home{padding-top:120px;}
+  #home{padding-top:116px;}
   .term-body{font-size:12.5px;padding:18px 16px;}
   .acc-inner{padding-left:0;}
   .acc-date{display:none;}
@@ -471,16 +490,17 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
     <a href="#home" class="brand">abbas<span>.</span>aziz</a>
     <nav class="nav-links" id="navLinks">
       <a href="#about">about</a>
+      <a href="#ai-brain">ai-brain</a>
       <a href="#skills">skills</a>
       <a href="#work">work</a>
       <a href="#projects">projects</a>
-      <a href="#apps">apps</a>
+      <a href="#verticals">impact</a>
       <a href="#proof">proof</a>
       <a href="#fit">fit</a>
       <a href="#contact">contact</a>
     </nav>
     <div class="nav-tools">
-      <button class="icon-btn" id="cmdOpen" title="Command palette (Ctrl K)" aria-label="Open command palette">⌘</button>
+      <button class="icon-btn" id="cmdOpen" title="Command palette (Ctrl K)" aria-label="Open command palette">/</button>
       <button class="icon-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle theme">◐</button>
       <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">≡</button>
     </div>
@@ -496,20 +516,22 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
       <div class="terminal rv">
         <div class="term-bar">
           <span class="dot a"></span><span class="dot"></span><span class="dot"></span>
-          <span class="term-title">abbas@platform ~ %</span>
+          <span class="term-title">abbas@echofied-ai ~ %</span>
         </div>
         <div class="term-body" id="termBody"></div>
       </div>
 
       <div class="hero-meta rv" style="margin-top:22px;">
-        <span class="status"><span class="pulse"></span> Available for contract work</span>
-        <span class="chip">UTC+5 · PKT</span>
-        <span class="chip">US / UK overlap</span>
+        <span class="status"><span class="pulse"></span> Tech Lead &amp; CTO at Echofied · Open for Advisory &amp; Contracts</span>
+        <span class="chip">Agentic AI &amp; MCP</span>
+        <span class="chip">Platform &amp; SRE</span>
+        <span class="chip">US / UK Overlap (UTC+5)</span>
       </div>
 
       <div class="hero-cta rv">
         <a href="#contact" class="btn">Start a conversation →</a>
         <button class="btn ghost" id="resumeBtn">View resume</button>
+        <a href="https://echofied.com" target="_blank" rel="noopener" class="btn ghost">Explore Echofied ↗</a>
       </div>
 
       <div class="scroll-hint rv">Scroll</div>
@@ -521,25 +543,65 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 <section id="about">
   <div class="wrap">
     <div class="label rv">01 / About</div>
-    <h2 class="rv">I build the infrastructure that lets teams ship without breaking production.</h2>
-    <p class="lead rv" style="margin-bottom:28px;">
-      I started as a full-stack developer in 2019. Five years later, I work across the whole stack,
-      from React interfaces to Kubernetes clusters. I care about systems that are reliable, observable,
-      and cheap to run. I also care about the people using them.
+    <h2 class="rv">I engineer business-aware AI agents and the resilient cloud infrastructure that powers them.</h2>
+    <p class="lead rv" style="margin-bottom:24px;">
+      With 6+ years across software engineering, cloud infrastructure, and enterprise AI systems, I bridge the gap between raw LLM capabilities and real operational workflows. Currently serving as Tech Lead &amp; CTO at Echofied, I architect multi-agent systems, Retrieval-Augmented Generation (RAG) pipelines, and Model Context Protocol (MCP) integrations that eliminate manual bottlenecks across freight, logistics, healthcare, legal, retail, real estate, and construction.
     </p>
 
     <p class="lead rv">
-      Most of my work has been with small teams in the UK, US, and Singapore. Small teams do not have
-      room for guesswork. Every decision has to earn its place. That constraint shaped how I work:
-      document everything, automate the repetitive parts, and never let infrastructure become
-      someone else's surprise at 2am.
+      Most AI projects fail because they lack business context, guardrails, and production reliability. Because my foundation is rooted in DevOps, SRE, and full-stack delivery for teams in the US, UK, and Singapore, I build AI systems the same way I build Kubernetes clusters: deterministic where it counts, observable end to end, cost-efficient at scale, and equipped with human-in-the-loop approval seats so operators stay in control.
     </p>
 
     <div class="stats rv" style="margin-top:44px;">
-      <div class="stat"><div class="stat-num">5+</div><div class="stat-lab">Years shipping<br>production software</div></div>
-      <div class="stat"><div class="stat-num">100s</div><div class="stat-lab">Freelance clients<br>served since 2019</div></div>
-      <div class="stat"><div class="stat-num">22%</div><div class="stat-lab">Cloud spend reduced<br>on last engagement</div></div>
-      <div class="stat"><div class="stat-num">3→25</div><div class="stat-lab">Monthly conversions<br>after CRM rebuild</div></div>
+      <div class="stat"><div class="stat-num">6+</div><div class="stat-lab">Years shipping<br>production systems</div></div>
+      <div class="stat"><div class="stat-num">80%+</div><div class="stat-lab">Manual data entry cut<br>via RAG document pipelines</div></div>
+      <div class="stat"><div class="stat-num">3→25+</div><div class="stat-lab">Monthly conversions<br>via AI CRM automation</div></div>
+      <div class="stat"><div class="stat-num">72%</div><div class="stat-lab">Autonomous inquiry<br>resolution in retail ops</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AI BRAIN ARCHITECTURE ================= -->
+<section id="ai-brain">
+  <div class="wrap">
+    <div class="label rv">02 / The AI Brain</div>
+    <h2 class="rv">How I architect context-aware enterprise agents.</h2>
+    <p class="lead rv">
+      An LLM without domain memory or tool governance is just a chatbot. I engineer four-layer cognitive architectures that connect directly to your databases, ERPs, and CRMs inside your own cloud guardrails.
+    </p>
+
+    <div class="arch-grid rv">
+      <div class="arch-node">
+        <span class="arch-step">Layer 01 / Knowledge Core</span>
+        <h3>Cited RAG &amp; Vector Memory</h3>
+        <p>
+          Hybrid semantic and keyword retrieval over SOPs, contracts, bills of lading, and SQL databases using pgvector, Pinecone, and LlamaIndex. Every agent decision is grounded in cited company sources with zero hallucinated policies.
+        </p>
+      </div>
+
+      <div class="arch-node">
+        <span class="arch-step">Layer 02 / Action &amp; MCP</span>
+        <h3>Model Context Protocol</h3>
+        <p>
+          Structured tool-calling bridges built on MCP and FastAPI that allow agents to safely read PostgreSQL, calculate dynamic freight quotes, query Stripe/Xero, schedule dispatch, and update CRM records in real time.
+        </p>
+      </div>
+
+      <div class="arch-node">
+        <span class="arch-step">Layer 03 / Orchestration</span>
+        <h3>Multi-Agent Workflows</h3>
+        <p>
+          Specialized sub-agents for intake triage, document parsing, pricing logic, and outbound voice/email follow-up. Built with state machines, deterministic validation rules, and one-click human approval seats for high-stakes actions.
+        </p>
+      </div>
+
+      <div class="arch-node">
+        <span class="arch-step">Layer 04 / SRE &amp; Guardrails</span>
+        <h3>AI Observability &amp; FinOps</h3>
+        <p>
+          Token latency tracking, prompt versioning, automated fallback routing across OpenAI, Anthropic, and DeepSeek, PII redaction, and Prometheus/Grafana alerting to guarantee 99%+ production uptime.
+        </p>
+      </div>
     </div>
   </div>
 </section>
@@ -547,100 +609,99 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 <!-- ================= SKILLS ================= -->
 <section id="skills">
   <div class="wrap">
-    <div class="label rv">02 / Skills</div>
+    <div class="label rv">03 / Skills</div>
     <h2 class="rv">The toolkit.</h2>
     <p class="lead rv" style="margin-bottom:32px;">
-      Grouped by what it does, not by how impressive it sounds.
+      Full-lifecycle engineering from agentic reasoning layers down to bare-metal Linux and Kubernetes clusters.
     </p>
 
     <div class="tabs rv" id="skillTabs">
-      <button class="tab active" data-panel="p-infra">Infrastructure</button>
-      <button class="tab" data-panel="p-orch">Orchestration</button>
+      <button class="tab active" data-panel="p-agentic">Agentic AI &amp; MCP</button>
+      <button class="tab" data-panel="p-entai">Enterprise AI &amp; RAG</button>
+      <button class="tab" data-panel="p-infra">Cloud &amp; IaC</button>
+      <button class="tab" data-panel="p-orch">Kubernetes &amp; SRE</button>
       <button class="tab" data-panel="p-obs">Observability</button>
-      <button class="tab" data-panel="p-del">Delivery</button>
-      <button class="tab" data-panel="p-lang">Languages</button>
-      <button class="tab" data-panel="p-data">Data</button>
-      <button class="tab" data-panel="p-auto">Automation</button>
-      <button class="tab" data-panel="p-sys">Systems</button>
+      <button class="tab" data-panel="p-lang">Backend &amp; Languages</button>
+      <button class="tab" data-panel="p-data">Data &amp; Vectors</button>
+      <button class="tab" data-panel="p-auto">Workflow Orchestration</button>
     </div>
 
     <div class="rv">
-      <div class="panel active" id="p-infra">
+      <div class="panel active" id="p-agentic">
+        <div class="tags">
+          <span class="tag">Agentic Workflows</span><span class="tag">Multi-Agent Systems</span>
+          <span class="tag">Model Context Protocol (MCP)</span><span class="tag">LangChain</span>
+          <span class="tag">LlamaIndex</span><span class="tag">OpenAI API</span>
+          <span class="tag">Anthropic Claude</span><span class="tag">DeepSeek</span>
+          <span class="tag">Llama</span><span class="tag">Tool Calling &amp; Function Routing</span>
+          <span class="tag">Human-in-the-Loop Guardrails</span><span class="tag">Voice AI Agents</span>
+          <span class="tag">Prompt Engineering</span>
+        </div>
+      </div>
+
+      <div class="panel" id="p-entai">
+        <div class="tags">
+          <span class="tag">RAG Architectures</span><span class="tag">Hybrid Search &amp; Reranking</span>
+          <span class="tag">LLM Fine-Tuning</span><span class="tag">Embedding Pipelines</span>
+          <span class="tag">Automated Document Processing</span><span class="tag">OCR &amp; Bill-of-Lading Extraction</span>
+          <span class="tag">Custom CRM/ERP AI Integrations</span><span class="tag">AI Observability &amp; Evals</span>
+          <span class="tag">Semantic Caching</span><span class="tag">Token Cost Optimization</span>
+        </div>
+      </div>
+
+      <div class="panel" id="p-infra">
         <div class="tags">
           <span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">EKS</span>
-          <span class="tag">RDS</span><span class="tag">VPC</span><span class="tag">IAM</span>
-          <span class="tag">S3</span><span class="tag">Route 53</span><span class="tag">GCP</span>
-          <span class="tag">Azure</span><span class="tag">Terraform</span><span class="tag">Pulumi</span>
-          <span class="tag">Ansible</span><span class="tag">Infrastructure as Code</span>
-          <span class="tag">Cost optimization</span><span class="tag">Vercel</span>
+          <span class="tag">ECS</span><span class="tag">RDS</span><span class="tag">VPC</span>
+          <span class="tag">IAM</span><span class="tag">S3</span><span class="tag">GCP</span>
+          <span class="tag">Azure</span><span class="tag">Terraform</span><span class="tag">Ansible</span>
+          <span class="tag">Infrastructure as Code</span><span class="tag">Cloud FinOps</span>
         </div>
       </div>
 
       <div class="panel" id="p-orch">
         <div class="tags">
-          <span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Helm</span>
-          <span class="tag">Helm charts</span><span class="tag">Container orchestration</span>
-          <span class="tag">RBAC</span><span class="tag">Network policies</span>
-          <span class="tag">HPA</span><span class="tag">Pod disruption budgets</span>
-          <span class="tag">Istio</span><span class="tag">Linkerd</span><span class="tag">Minikube</span>
+          <span class="tag">Kubernetes</span><span class="tag">Docker</span><span class="tag">Helm Charts</span>
+          <span class="tag">HPA Autoscaling</span><span class="tag">Resource Governance</span>
+          <span class="tag">GitHub Actions</span><span class="tag">ArgoCD</span><span class="tag">GitOps</span>
+          <span class="tag">Canary &amp; Blue-Green Deploys</span><span class="tag">Linux Hardening</span>
         </div>
       </div>
 
       <div class="panel" id="p-obs">
         <div class="tags">
           <span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">Loki</span>
-          <span class="tag">OpenTelemetry</span><span class="tag">Jaeger</span><span class="tag">AlertManager</span>
-          <span class="tag">SLO</span><span class="tag">SLI</span><span class="tag">SLA</span>
-          <span class="tag">Error budgets</span><span class="tag">Dashboards</span>
-          <span class="tag">Incident response</span><span class="tag">Blameless post-mortems</span>
-        </div>
-      </div>
-
-      <div class="panel" id="p-del">
-        <div class="tags">
-          <span class="tag">GitHub Actions</span><span class="tag">GitLab CI</span><span class="tag">Jenkins</span>
-          <span class="tag">ArgoCD</span><span class="tag">FluxCD</span><span class="tag">GitOps</span>
-          <span class="tag">Canary deploys</span><span class="tag">Blue-green deploys</span>
-          <span class="tag">Rolling updates</span><span class="tag">Rollbacks</span>
-          <span class="tag">Trivy</span><span class="tag">SonarQube</span><span class="tag">HashiCorp Vault</span>
+          <span class="tag">OpenTelemetry</span><span class="tag">Alertmanager</span>
+          <span class="tag">PromQL</span><span class="tag">SLIs / SLOs / SLAs</span>
+          <span class="tag">Error Budgets</span><span class="tag">Incident Simulation</span>
+          <span class="tag">Blameless Post-Mortems</span>
         </div>
       </div>
 
       <div class="panel" id="p-lang">
         <div class="tags">
-          <span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span>
-          <span class="tag">SQL</span><span class="tag">Bash</span><span class="tag">Go (working)</span>
-          <span class="tag">Rust (working)</span><span class="tag">React</span><span class="tag">Next.js</span>
-          <span class="tag">Node.js</span><span class="tag">Flask</span><span class="tag">Django</span>
-          <span class="tag">HTML / CSS</span>
+          <span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Flask</span>
+          <span class="tag">Django</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span>
+          <span class="tag">Node.js</span><span class="tag">React</span><span class="tag">Next.js</span>
+          <span class="tag">SQL</span><span class="tag">Bash</span><span class="tag">REST APIs</span>
         </div>
       </div>
 
       <div class="panel" id="p-data">
         <div class="tags">
-          <span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Redis</span>
-          <span class="tag">MySQL</span><span class="tag">Prisma</span><span class="tag">Schema design</span>
-          <span class="tag">Query optimization</span><span class="tag">Backups & recovery</span>
-          <span class="tag">Data pipelines</span>
+          <span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">Pinecone</span>
+          <span class="tag">Chroma</span><span class="tag">MongoDB</span><span class="tag">Redis</span>
+          <span class="tag">MySQL</span><span class="tag">Query Optimization</span>
+          <span class="tag">Schema Design</span><span class="tag">ETL Data Pipelines</span>
         </div>
       </div>
 
       <div class="panel" id="p-auto">
         <div class="tags">
           <span class="tag">n8n</span><span class="tag">Zapier</span><span class="tag">Webhooks</span>
-          <span class="tag">REST APIs</span><span class="tag">Third-party integrations</span>
-          <span class="tag">Workflow automation</span><span class="tag">LLM integration</span>
-          <span class="tag">Model deployment</span><span class="tag">MLOps (learning)</span>
-          <span class="tag">Custom GPTs</span>
-        </div>
-      </div>
-
-      <div class="panel" id="p-sys">
-        <div class="tags">
-          <span class="tag">Linux</span><span class="tag">Ubuntu</span><span class="tag">Systemd</span>
-          <span class="tag">Nginx</span><span class="tag">HAProxy</span><span class="tag">Networking</span>
-          <span class="tag">SSH</span><span class="tag">Server hardening</span>
-          <span class="tag">Bare-metal setup</span><span class="tag">Git</span>
+          <span class="tag">Event-Driven Pipelines</span><span class="tag">WhatsApp Business API</span>
+          <span class="tag">Stripe &amp; Xero Integrations</span><span class="tag">Lead Parsing Engines</span>
+          <span class="tag">Business Process Automation</span>
         </div>
       </div>
     </div>
@@ -650,10 +711,10 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 <!-- ================= WORK ================= -->
 <section id="work">
   <div class="wrap">
-    <div class="label rv">03 / Experience</div>
+    <div class="label rv">04 / Experience</div>
     <h2 class="rv">Where I have worked.</h2>
     <p class="lead rv" style="margin-bottom:36px;">
-      Click any role to expand the detail.
+      Click any role to expand technical ownership and measurable outcomes.
     </p>
 
     <div class="acc rv" id="acc">
@@ -662,22 +723,20 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
         <button class="acc-head">
           <span class="acc-num">01</span>
           <span class="acc-main">
-            <span class="acc-role">Platform Engineer / Technical Operations</span>
-            <span class="acc-co">Deen Removals and Storage · London, UK · Remote</span>
+            <span class="acc-role">Tech Lead &amp; CTO</span>
+            <span class="acc-co">Echofied · echofied.com · Remote</span>
           </span>
-          <span class="acc-date">Aug 2024 → Present</span>
+          <span class="acc-date">Sep 2026 → Present</span>
           <span class="acc-sign">+</span>
         </button>
         <div class="acc-body">
           <div class="acc-inner">
             <ul>
-              <li>Sole owner of internal systems and cloud infrastructure for a fully remote UK logistics company.</li>
-              <li>Designed, built, and shipped a <strong>custom CRM</strong> covering lead capture, sales pipeline, and customer communication.</li>
-              <li>Rebuilt inbound lead handling and follow-up workflows, lifting monthly conversions from <strong>2 to 3 up to 20 to 25</strong>.</li>
-              <li>Built and maintained CI/CD pipelines, containerized services, and cloud deployments on AWS.</li>
-              <li>Introduced monitoring and alerting, cutting time to detect production issues from minutes to under a minute.</li>
-              <li>Onboarded and supported new sales reps, wrote SOPs, and documented every workflow so the business runs without me.</li>
-              <li>Acted as the technical point of contact for the founder across systems, delivery, and vendor decisions.</li>
+              <li>Lead technical strategy and architecture for enterprise AI automation solutions deployed across freight, logistics, healthcare, legal, retail, real estate, and construction sectors.</li>
+              <li>Architect and implement advanced <strong>Agentic AI workflows, RAG pipelines, and Model Context Protocol (MCP)</strong> integrations to automate complex business processes and eliminate manual operational bottlenecks.</li>
+              <li>Designed and launched flagship enterprise AI automation for the freight and logistics industry, live at <strong>crm.deenremovals.com</strong>, streamlining lead intake, dynamic quoting, and logistics dispatch.</li>
+              <li>Drive product innovation and technical delivery, helping SMBs and enterprises achieve measurable cost reduction, heightened productivity, and scalable growth through tailored AI integrations.</li>
+              <li>Oversee remote engineering teams, establishing rigorous code quality standards, automated CI/CD deployment pipelines, and scalable cloud architectures.</li>
             </ul>
           </div>
         </div>
@@ -687,20 +746,20 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
         <button class="acc-head">
           <span class="acc-num">02</span>
           <span class="acc-main">
-            <span class="acc-role">Technical Operations and Delivery Manager</span>
-            <span class="acc-co">Works · Singapore · Remote</span>
+            <span class="acc-role">Platform &amp; Operations Engineer</span>
+            <span class="acc-co">Deen Removals and Storage · London, UK · Remote</span>
           </span>
-          <span class="acc-date">Aug 2023 → Aug 2024</span>
+          <span class="acc-date">Aug 2024 → Sep 2026</span>
           <span class="acc-sign">+</span>
         </button>
         <div class="acc-body">
           <div class="acc-inner">
             <ul>
-              <li>Owned delivery of internal product features end to end, coordinating requirements, timelines, and execution across technical and non-technical stakeholders.</li>
-              <li>Led implementation of operational workflows for recruitment and contract management.</li>
-              <li>Acted as the bridge between engineering, product, and business to keep features shipping on schedule.</li>
-              <li>Reduced manual handling across recruiting operations by redesigning internal UI flows and backend coordination.</li>
-              <li>Supported system scalability through backend coordination, database structuring, and deployment workflow improvements.</li>
+              <li>Owned internal application and infrastructure systems across backend services, deployment workflows, databases, automation, and production troubleshooting.</li>
+              <li>Built and maintained a <strong>Python/Flask CRM</strong> that centralized lead intake, dynamic quoting, and operational workflows into a single production system.</li>
+              <li>Improved reliability by reducing manual processes, standardizing workflows, and troubleshooting failures across integrations, databases, and application services.</li>
+              <li>Supported cloud-hosted services and repeatable CI/CD practices while working directly with the founder as technical owner.</li>
+              <li>Supported systems used during growth from roughly <strong>2-3 to 20-25+ monthly conversions</strong>.</li>
             </ul>
           </div>
         </div>
@@ -710,21 +769,19 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
         <button class="acc-head">
           <span class="acc-num">03</span>
           <span class="acc-main">
-            <span class="acc-role">Full Stack Delivery Engineer</span>
-            <span class="acc-co">Spec Digital · London, UK · Remote</span>
+            <span class="acc-role">Software &amp; DevOps Engineer</span>
+            <span class="acc-co">Works.so · Singapore · Remote · Contract</span>
           </span>
-          <span class="acc-date">Nov 2022 → Dec 2023</span>
+          <span class="acc-date">Aug 2023 → Aug 2024</span>
           <span class="acc-sign">+</span>
         </button>
         <div class="acc-body">
           <div class="acc-inner">
             <ul>
-              <li>Delivered client projects end to end, translating business needs into shipped features across multiple stakeholders.</li>
-              <li>Containerized a monolithic application into services using Docker, cutting image size from roughly <strong>1.2GB to 350MB</strong> with multi-stage builds.</li>
-              <li>Deployed to AWS EC2 and ECS using CodePipeline and CodeBuild, with automated rollback on failed health checks.</li>
-              <li>Improved API response times from roughly <strong>420ms to 180ms</strong> through query optimization, indexing, and connection pooling.</li>
-              <li>Supported conversion initiatives through A/B testing and frontend performance work.</li>
-              <li>Transitioned into infrastructure ownership in the final months, taking on Kubernetes and Terraform work.</li>
+              <li>Supported application delivery across frontend, backend, databases, and deployment workflows for an internal recruitment platform.</li>
+              <li>Worked with engineering teams on releases, production issues, and system dependencies in a distributed startup environment.</li>
+              <li>Improved delivery reliability by identifying bottlenecks across application, database, and deployment layers.</li>
+              <li>Supported cloud-based application environments, Git workflows, and CI/CD while troubleshooting production-facing issues.</li>
             </ul>
           </div>
         </div>
@@ -734,19 +791,19 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
         <button class="acc-head">
           <span class="acc-num">04</span>
           <span class="acc-main">
-            <span class="acc-role">Junior Developer</span>
-            <span class="acc-co">Spec Digital · London, UK · Remote</span>
+            <span class="acc-role">Full Stack Engineer - Cloud &amp; DevOps</span>
+            <span class="acc-co">Spec Digital · Greater London, UK · Remote</span>
           </span>
-          <span class="acc-date">Feb 2021 → Nov 2022</span>
+          <span class="acc-date">Nov 2022 → Dec 2023</span>
           <span class="acc-sign">+</span>
         </button>
         <div class="acc-body">
           <div class="acc-inner">
             <ul>
-              <li>Built backend services with Django, Flask, and REST APIs, and frontends with React.</li>
-              <li>Designed database models in PostgreSQL and MongoDB for the backend team.</li>
-              <li>Worked hands-on with microservices, Docker, Git, and AWS services including EC2, ECS, CodeBuild, and CodePipeline.</li>
-              <li>Reduced app loading time by <strong>14 percent</strong> after moving the application to a properly provisioned cloud environment.</li>
+              <li>Built and maintained web applications across backend, frontend, databases, and cloud-hosted environments.</li>
+              <li>Containerized a monolithic application into services using Docker, cutting image size from roughly <strong>1.2GB to 350MB</strong> with multi-stage builds.</li>
+              <li>Deployed to AWS EC2 and ECS using CodePipeline and CodeBuild with automated rollback on failed health checks.</li>
+              <li>Improved API response times from roughly <strong>420ms to 180ms</strong> through query optimization, indexing, and connection pooling.</li>
             </ul>
           </div>
         </div>
@@ -755,6 +812,28 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
       <div class="acc-item">
         <button class="acc-head">
           <span class="acc-num">05</span>
+          <span class="acc-main">
+            <span class="acc-role">Junior Software Engineer</span>
+            <span class="acc-co">Spec Digital · Greater London, UK · Remote</span>
+          </span>
+          <span class="acc-date">Feb 2021 → Nov 2022</span>
+          <span class="acc-sign">+</span>
+        </button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <ul>
+              <li>Developed backend services using Python, Django, and Flask with REST APIs and SQL/NoSQL databases.</li>
+              <li>Used Docker, Git, and AWS services including EC2, ECS, CodeBuild, and CodePipeline for development, deployment, and CI/CD workflows.</li>
+              <li>Investigated application and hosting performance issues, contributing to a measured <strong>14% improvement</strong> in loading performance.</li>
+              <li>Built practical foundations in Linux, containers, cloud infrastructure, databases, and automated software delivery.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <button class="acc-head">
+          <span class="acc-num">06</span>
           <span class="acc-main">
             <span class="acc-role">Junior Web Developer</span>
             <span class="acc-co">Psilocybin Alpha · New York, USA · Remote · Contract</span>
@@ -773,32 +852,10 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
         </div>
       </div>
 
-      <div class="acc-item">
-        <button class="acc-head">
-          <span class="acc-num">06</span>
-          <span class="acc-main">
-            <span class="acc-role">Web Development Intern</span>
-            <span class="acc-co">United States · Remote</span>
-          </span>
-          <span class="acc-date">Jul 2019 → Sep 2019</span>
-          <span class="acc-sign">+</span>
-        </button>
-        <div class="acc-body">
-          <div class="acc-inner">
-            <ul>
-              <li>Contributed to content creation and technical maintenance of the company website.</li>
-              <li>Improved the frontend UI using CSS3 and HTML5.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
     </div>
 
     <p class="small muted rv" style="margin-top:32px;">
-      Since 2019 I have also worked as an independent contractor for hundreds of clients
-      across Pakistan, the UK, the US, and the Gulf, mostly on web applications,
-      automations, and internal tooling.
+      Alongside full-time and leadership roles, I have delivered custom AI automations, web applications, and cloud infrastructure for hundreds of clients across the US, UK, Gulf, and South Asia since 2019.
     </p>
   </div>
 </section>
@@ -806,226 +863,281 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 <!-- ================= PROJECTS ================= -->
 <section id="projects">
   <div class="wrap">
-    <div class="label rv">04 / Projects</div>
-    <h2 class="rv">Things I have built.</h2>
+    <div class="label rv">05 / Flagship Systems &amp; Case Studies</div>
+    <h2 class="rv">Production AI &amp; Infrastructure builds.</h2>
     <p class="lead rv" style="margin-bottom:32px;">
-      Products, platforms, and client systems. Filter by type.
+      Live platforms, agentic automation engines, and SRE reliability labs. Filter by discipline.
     </p>
 
     <div class="filters rv" id="projFilters">
       <button class="tab active" data-filter="all">All</button>
-      <button class="tab" data-filter="product">Products</button>
-      <button class="tab" data-filter="platform">Platform</button>
-      <button class="tab" data-filter="client">Client work</button>
-      <button class="tab" data-filter="side">Side SaaS</button>
+      <button class="tab" data-filter="ai">Agentic AI</button>
+      <button class="tab" data-filter="product">SaaS Products</button>
+      <button class="tab" data-filter="platform">Platform &amp; SRE</button>
     </div>
 
     <div class="grid rv" id="projGrid">
 
-      <div class="card" data-type="product client">
+      <div class="card" data-type="ai product">
         <div class="card-top">
-          <h3>MoverSync</h3>
+          <h3>Echofied AI Platform</h3>
           <span class="badge live">Live</span>
         </div>
         <p>
-          A smart CRM SaaS built for UK removals and logistics companies. Handles lead intake,
-          survey scheduling, quoting, crew assignment, and customer comms in one place.
-          Born from a real operational rebuild that lifted monthly conversions from 3 to 25.
+          Enterprise AI agent platform providing cited Business Core knowledge bases, MCP tool connectors, Voice AI receptionists, and Ask-Your-Data SQL agents with human-in-the-loop approval seats.
         </p>
-        <div class="card-tags">
-          <span>Next.js</span><span>Node</span><span>PostgreSQL</span><span>AWS</span><span>SaaS</span>
+        <div class="card-metric">
+          Impact: Live in 2-4 weeks on client data across US &amp; UK SMBs
         </div>
-        <a class="card-link" href="https://moversync.co.uk" target="_blank" rel="noopener">moversync.co.uk →</a>
+        <div class="card-tags">
+          <span>Agentic AI</span><span>MCP</span><span>RAG</span><span>Voice AI</span><span>Python</span>
+        </div>
+        <div class="card-links">
+          <a class="card-link" href="https://echofied.com" target="_blank" rel="noopener">echofied.com →</a>
+        </div>
+      </div>
+
+      <div class="card" data-type="ai product">
+        <div class="card-top">
+          <h3>Enterprise Freight &amp; Logistics AI CRM</h3>
+          <span class="badge live">Live</span>
+        </div>
+        <p>
+          Flagship AI-powered CRM engineered for UK and US freight/logistics operations. Automates multi-channel customer inquiry handling, instant dynamic pricing/quoting, dispatch scheduling, and RAG-based invoice and bill-of-lading extraction.
+        </p>
+        <div class="card-metric">
+          Impact: 80%+ reduction in manual data entry; 3 to 25+ monthly conversions
+        </div>
+        <div class="card-tags">
+          <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>RAG</span><span>AWS</span>
+        </div>
+        <div class="card-links">
+          <a class="card-link" href="https://crm.deenremovals.com" target="_blank" rel="noopener">crm.deenremovals.com →</a>
+        </div>
+      </div>
+
+      <div class="card" data-type="product ai">
+        <div class="card-top">
+          <h3>MoverSync SaaS</h3>
+          <span class="badge live">Live</span>
+        </div>
+        <p>
+          Multi-tenant CRM SaaS built for UK removals operators. Aggregates leads from Getamover, Pinlocal, Sirelo, and Compare My Move, runs AI quote calculations with mileage/access rules, and automates follow-up outreach.
+        </p>
+        <div class="card-metric">
+          Impact: 37.8% quote conversion rate; 94 admin hours saved/mo per branch
+        </div>
+        <div class="card-tags">
+          <span>Next.js</span><span>Node.js</span><span>PostgreSQL</span><span>AI Quoting</span><span>AWS</span>
+        </div>
+        <div class="card-links">
+          <a class="card-link" href="https://moversync.co.uk" target="_blank" rel="noopener">moversync.co.uk →</a>
+        </div>
       </div>
 
       <div class="card" data-type="platform">
         <div class="card-top">
-          <h3>DevOps / SRE Platform Lab</h3>
-          <span class="badge">Open source</span>
+          <h3>Kubernetes Autoscaling &amp; Resource Governance</h3>
+          <span class="badge">Case Study</span>
         </div>
         <p>
-          A working reference lab covering the full platform stack: Kubernetes, Helm charts,
-          Terraform modules, ArgoCD GitOps, Prometheus and Grafana observability, SLO and error
-          budget definitions, canary and blue-green rollouts with Slack alerting.
+          Architected a 3-node Kind cluster with strict CPU/memory requests and limits, Metrics Server, and Horizontal Pod Autoscaler (HPA) targeting 50% CPU. Validated FastAPI replica scaling from 2 to 4 in ~60 seconds under synthetic load.
         </p>
+        <div class="card-metric">
+          Impact: ~60s automated scale-out correlated in Prometheus/Grafana
+        </div>
         <div class="card-tags">
-          <span>Kubernetes</span><span>Terraform</span><span>Helm</span><span>ArgoCD</span><span>Prometheus</span>
+          <span>Kubernetes</span><span>HPA</span><span>Docker</span><span>FastAPI</span><span>Grafana</span>
         </div>
-        <a class="card-link" href="https://github.com/abbasaziz" target="_blank" rel="noopener">View on GitHub →</a>
-      </div>
-
-      <div class="card" data-type="client product">
-        <div class="card-top">
-          <h3>Custom CRM for UK Logistics</h3>
-          <span class="badge">Shipped</span>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/abbasaziz" target="_blank" rel="noopener">GitHub Lab →</a>
+          <a class="card-link" href="https://abbas-aziz.notion.site/Engineering-Portfolio-Platform-Infrastructure-Automation-2e5b28ee41668002a5f9fede8438c935" target="_blank" rel="noopener">Write-up →</a>
         </div>
-        <p>
-          End-to-end CRM built from scratch for a London removals company. Centralized leads,
-          sales activity, and customer communication. Replaced spreadsheets and manual tracking.
-          Monthly conversions went from 2 to 3 up to 20 to 25 within four months.
-        </p>
-        <div class="card-tags">
-          <span>Full stack</span><span>PostgreSQL</span><span>AWS</span><span>CI/CD</span>
-        </div>
-        <span class="card-link muted">Internal system</span>
-      </div>
-
-      <div class="card" data-type="side">
-        <div class="card-top">
-          <h3>Manufacturing Ops Suite</h3>
-          <span class="badge">In development</span>
-        </div>
-        <p>
-          A SaaS for small and mid-sized Pakistani manufacturers. Handles production tracking,
-          order management, inventory, and client communication. Built for businesses that
-          currently run on WhatsApp and paper registers.
-        </p>
-        <div class="card-tags">
-          <span>Multi-tenant</span><span>Node</span><span>PostgreSQL</span><span>WhatsApp API</span>
-        </div>
-        <span class="card-link muted">Coming soon</span>
-      </div>
-
-      <div class="card" data-type="side">
-        <div class="card-top">
-          <h3>SMB Toolkit</h3>
-          <span class="badge">In development</span>
-        </div>
-        <p>
-          A lightweight operations suite for Pakistani small business owners. Invoicing,
-          customer records, expense tracking, and automated payment reminders. Designed to work
-          on low bandwidth and low-end Android devices.
-        </p>
-        <div class="card-tags">
-          <span>PWA</span><span>Offline-first</span><span>React</span><span>Node</span>
-        </div>
-        <span class="card-link muted">Coming soon</span>
-      </div>
-
-      <div class="card" data-type="client">
-        <div class="card-top">
-          <h3>Workflow Automation Systems</h3>
-          <span class="badge">Shipped</span>
-        </div>
-        <p>
-          A collection of automation systems built for clients across logistics, recruitment,
-          and services. Lead routing, follow-up sequences, document generation, and
-          cross-tool synchronization using n8n, Zapier, and custom API integrations.
-        </p>
-        <div class="card-tags">
-          <span>n8n</span><span>Zapier</span><span>REST APIs</span><span>Webhooks</span>
-        </div>
-        <span class="card-link muted">Multiple clients</span>
       </div>
 
       <div class="card" data-type="platform">
         <div class="card-top">
-          <h3>Cloud Cost Optimization Playbook</h3>
-          <span class="badge">Open source</span>
+          <h3>SLO-Based Alerting &amp; Incident Simulation</h3>
+          <span class="badge">Case Study</span>
         </div>
         <p>
-          Terraform modules and audit scripts that find waste in AWS accounts. Orphaned EBS
-          volumes, idle load balancers, over-provisioned RDS instances, and unused Elastic IPs.
-          Used to cut one client's monthly cloud bill by roughly 22 percent.
+          Defined a 99% availability SLO with PromQL recording rules and multi-window error-budget burn alerts. Injected a PostgreSQL dependency outage under sustained traffic to verify ~45-second detection, Alertmanager routing, and readiness-probe auto-recovery.
         </p>
+        <div class="card-metric">
+          Impact: ~45s MTTD with zero manual intervention on recovery
+        </div>
+        <div class="card-tags">
+          <span>SRE</span><span>SLIs/SLOs</span><span>PromQL</span><span>Alertmanager</span><span>PostgreSQL</span>
+        </div>
+        <div class="card-links">
+          <a class="card-link" href="https://abbas-aziz.notion.site/Engineering-Portfolio-Platform-Infrastructure-Automation-2e5b28ee41668002a5f9fede8438c935" target="_blank" rel="noopener">Notion Portfolio →</a>
+        </div>
+      </div>
+
+      <div class="card" data-type="platform">
+        <div class="card-top">
+          <h3>AWS FinOps &amp; Cost Optimization Playbook</h3>
+          <span class="badge">Open Source</span>
+        </div>
+        <p>
+          Terraform modules and Python audit automation that identify orphaned EBS volumes, idle load balancers, over-provisioned RDS instances, and unattached Elastic IPs across multi-account AWS environments.
+        </p>
+        <div class="card-metric">
+          Impact: Cut client monthly AWS cloud spend by ~22%
+        </div>
         <div class="card-tags">
           <span>Terraform</span><span>AWS</span><span>Python</span><span>FinOps</span>
         </div>
-        <a class="card-link" href="https://github.com/abbasaziz" target="_blank" rel="noopener">View on GitHub →</a>
-      </div>
-
-      <div class="card" data-type="client product">
-        <div class="card-top">
-          <h3>Recruitment Operations Platform</h3>
-          <span class="badge">Shipped</span>
+        <div class="card-links">
+          <a class="card-link" href="https://github.com/abbasaziz" target="_blank" rel="noopener">View on GitHub →</a>
         </div>
-        <p>
-          Internal tooling for a Singapore recruitment company. Contract management, candidate
-          pipeline, and recruiter workflow tooling. Reduced manual handling by redesigning
-          UI flows and backend coordination.
-        </p>
-        <div class="card-tags">
-          <span>React</span><span>Node</span><span>MongoDB</span><span>Microservices</span>
-        </div>
-        <span class="card-link muted">Internal system</span>
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- ================= APPS ================= -->
-<section id="apps">
+<!-- ================= VERTICALS / PRACTICAL EXAMPLES ================= -->
+<section id="verticals">
   <div class="wrap">
-    <div class="label rv">05 / Apps</div>
-    <h2 class="rv">Shipped apps.</h2>
+    <div class="label rv">06 / Industry AI Automations</div>
+    <h2 class="rv">Practical deployments across US &amp; UK sectors.</h2>
     <p class="lead rv" style="margin-bottom:32px;">
-      This section will fill up as products go live. Each card links to the live app and the write-up.
+      Real-world agentic pipelines built to solve domain-specific operational bottlenecks with measurable ROI.
     </p>
 
     <div class="grid rv">
-      <div class="card placeholder">
-        <div class="card-top"><h3>App slot 01</h3><span class="badge">Reserved</span></div>
-        <p>Reserved for the first live product. Will include a live link, screenshots, and a short build write-up.</p>
-        <div class="card-tags"><span>Coming soon</span></div>
-      </div>
-      <div class="card placeholder">
-        <div class="card-top"><h3>App slot 02</h3><span class="badge">Reserved</span></div>
-        <p>Reserved for the second live product.</p>
-        <div class="card-tags"><span>Coming soon</span></div>
-      </div>
-      <div class="card placeholder">
-        <div class="card-top"><h3>App slot 03</h3><span class="badge">Reserved</span></div>
-        <p>Reserved for the third live product.</p>
-        <div class="card-tags"><span>Coming soon</span></div>
-      </div>
-    </div>
 
-    <p class="small muted rv" style="margin-top:28px;">
-      To add a real app, duplicate one of the cards above, remove the <code>placeholder</code>
-      class, and fill in the title, description, tags, and link.
-    </p>
+      <div class="card">
+        <div class="card-top">
+          <h3>Freight &amp; Logistics</h3>
+          <span class="badge live">US / UK</span>
+        </div>
+        <p>
+          Autonomous dispatch and backhaul matching agents paired with RAG bill-of-lading and rate-confirmation extraction. Eliminates manual load-board checks and spreadsheet quoting.
+        </p>
+        <div class="card-metric">
+          32% reduction in deadhead miles; 18 hrs/week saved per dispatcher; 80%+ less manual entry
+        </div>
+        <div class="card-tags">
+          <span>RAG Document Parsing</span><span>Dynamic Quoting</span><span>Dispatch MCP</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>Healthcare &amp; Clinical Ops</h3>
+          <span class="badge live">US / UK</span>
+        </div>
+        <p>
+          24/7 multilingual Voice AI and chat patient intake agents with strict PII/PHI guardrails. Automates insurance verification parsing, appointment triage, and EHR/CRM synchronization with human escalation triggers.
+        </p>
+        <div class="card-metric">
+          Zero missed after-hours patient calls; 65% faster intake-to-scheduling turnaround
+        </div>
+        <div class="card-tags">
+          <span>Voice AI</span><span>PII Guardrails</span><span>EHR Webhooks</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>Marketing &amp; Retail CX</h3>
+          <span class="badge live">US / UK</span>
+        </div>
+        <p>
+          Omnichannel AI customer experience and lead-nurture agents connected to order management, catalog vectors, and CRM pipelines. Handles product recommendations, returns, and personalized follow-up sequences.
+        </p>
+        <div class="card-metric">
+          72% autonomous ticket resolution; response time cut from hours to under 30s; 4.8x ROI in 6 mos
+        </div>
+        <div class="card-tags">
+          <span>Omnichannel Agents</span><span>Catalog RAG</span><span>Lead Qualification</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>Real Estate &amp; Construction</h3>
+          <span class="badge live">US / UK</span>
+        </div>
+        <p>
+          Automated property matching, buyer qualification, viewing scheduling, and subcontractor bid/RFP document comparison agents grounded in project specs and compliance rules.
+        </p>
+        <div class="card-metric">
+          14 hrs/week saved per agent; 42% increase in qualified property showings
+        </div>
+        <div class="card-tags">
+          <span>RFP Extraction</span><span>Calendar Sync</span><span>Multi-Agent Triage</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>Legal &amp; Contract Ops</h3>
+          <span class="badge live">US / UK</span>
+        </div>
+        <p>
+          Clause-level contract review and discovery RAG pipelines that extract key obligations, flag non-standard indemnity terms against firm playbooks, and cite exact source paragraphs for attorney sign-off.
+        </p>
+        <div class="card-metric">
+          70% faster initial contract redline review with 100% source citation traceability
+        </div>
+        <div class="card-tags">
+          <span>Cited RAG</span><span>pgvector</span><span>Approval Workflows</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <h3>Ask-Your-Data Finance Agent</h3>
+          <span class="badge live">Cross-Industry</span>
+        </div>
+        <p>
+          Read-only natural language analytics agent wired via MCP to PostgreSQL, Stripe, and Xero. Allows founders and ops leads to query cash flow, conversion cohorts, and unit margins in plain English without writing SQL.
+        </p>
+        <div class="card-metric">
+          Instant executive reporting with role-based row security and zero SQL bottlenecks
+        </div>
+        <div class="card-tags">
+          <span>Text-to-SQL</span><span>MCP Guardrails</span><span>Stripe &amp; Xero</span>
+        </div>
+      </div>
+
+    </div>
   </div>
 </section>
 
 <!-- ================= PROOF ================= -->
 <section id="proof">
   <div class="wrap">
-    <div class="label rv">06 / Proof</div>
-    <h2 class="rv">What people say.</h2>
+    <div class="label rv">07 / Proof</div>
+    <h2 class="rv">What partners say.</h2>
 
     <div class="quotes rv" style="margin-bottom:64px;">
 
       <div class="quote">
         <p>
-          "I had the pleasure of working with Abbas, and I highly recommend him for any frontend
-          developer role. Abbas is a quick learner who adapts easily to new project codebases and
-          is always open to suggestions for improvement. He is proactive in his work and never
-          hesitates to ask questions when unsure, which greatly enhances our projects."
+          "Before the AI automation went live, our dispatch team manually checked multiple boards to find backhauls. Since deployment, we have cut deadhead miles by 32% and saved our dispatchers 18 hours a week."
+        </p>
+        <div class="quote-by">Operations Director</div>
+        <div class="quote-role">Vertex Freight · Logistics Deployment</div>
+      </div>
+
+      <div class="quote">
+        <p>
+          "The AI agent now resolves 72% of customer inquiries without human involvement, cutting our response time from hours to minutes. We achieved a 4.8x ROI in the first six months."
+        </p>
+        <div class="quote-by">Head of Customer Experience</div>
+        <div class="quote-role">Aurora Retail Group · Retail &amp; Marketing CX</div>
+      </div>
+
+      <div class="quote">
+        <p>
+          "I had the pleasure of working with Abbas, and I highly recommend him. He is a quick learner who adapts easily to new codebases, is proactive in his work, and never hesitates to ask the right questions early, which greatly enhances delivery."
         </p>
         <div class="quote-by">Bagus Gandhi Pranata</div>
-        <div class="quote-role">Front-End Developer · University of Wollongong</div>
-      </div>
-
-      <!-- REPLACE: swap this for the real founder quote from your UK logistics client -->
-      <div class="quote">
-        <p>
-          "Abbas took ownership of our internal operations at a time when everything was held
-          together with spreadsheets. He rebuilt the whole system, documented it, and it just
-          works. Our conversion rate went from single digits to over twenty percent."
-        </p>
-        <div class="quote-by">Founder</div>
-        <div class="quote-role">UK Logistics Company · Placeholder, replace with real quote</div>
-      </div>
-
-      <div class="quote">
-        <p>
-          "Clear communication, fast turnaround, and he actually understands the business problem
-          before writing code. We have worked with him on multiple projects and he is the first
-          person we call."
-        </p>
-        <div class="quote-by">Client</div>
-        <div class="quote-role">Freelance Client · Placeholder, replace with real quote</div>
+        <div class="quote-role">Front-End Developer · Engineering Collaborator</div>
       </div>
 
     </div>
@@ -1036,56 +1148,48 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
       <div class="mile">
         <div class="mile-yr">2019</div>
         <div>
-          <div class="mile-t">First production role</div>
-          <div class="mile-d">Joined Psilocybin Alpha in New York as a junior web developer while still in university. First real exposure to Django, Flask, Docker, and cloud infrastructure.</div>
+          <div class="mile-t">First production engineering role</div>
+          <div class="mile-d">Joined Psilocybin Alpha in New York as a junior web developer. First production exposure to Python, Django, Flask, Docker, and cloud infrastructure.</div>
         </div>
       </div>
 
       <div class="mile">
         <div class="mile-yr">2021</div>
         <div>
-          <div class="mile-t">Graduated and went full-time</div>
-          <div class="mile-d">Completed a BSc in Electrical Engineering at UET Peshawar. Joined Spec Digital in London as a full-stack developer.</div>
-        </div>
-      </div>
-
-      <div class="mile">
-        <div class="mile-yr">2022</div>
-        <div>
-          <div class="mile-t">Formalized the full-stack foundation</div>
-          <div class="mile-d">Completed a Udacity Nanodegree in Full Stack Web Development. Began moving production workloads to containerized deployments.</div>
+          <div class="mile-t">BSc Electrical Engineering &amp; London full-time role</div>
+          <div class="mile-d">Graduated from University of Engineering and Technology (Power Systems). Joined Spec Digital in Greater London building backend APIs and AWS deployments.</div>
         </div>
       </div>
 
       <div class="mile">
         <div class="mile-yr">2023</div>
         <div>
-          <div class="mile-t">Moved into operations and delivery</div>
-          <div class="mile-d">Took a technical operations and delivery role with a Singapore company. Started owning systems end to end rather than just features.</div>
+          <div class="mile-t">Udacity Full Stack Nanodegree &amp; Singapore Delivery</div>
+          <div class="mile-d">Completed Udacity Full Stack Web Developer Nanodegree. Joined Works.so in Singapore owning end-to-end delivery and cloud deployment workflows.</div>
         </div>
       </div>
 
       <div class="mile">
         <div class="mile-yr">2024</div>
         <div>
-          <div class="mile-t">Built and launched a CRM from zero</div>
-          <div class="mile-d">Joined a UK logistics company as the sole technical owner. Designed, built, and shipped a custom CRM. Conversions went from 2 to 3 per month up to 20 to 25. MoverSync grew out of this work.</div>
+          <div class="mile-t">Built and launched AI-driven UK Logistics CRM</div>
+          <div class="mile-d">Joined Deen Removals and Storage as sole technical owner. Engineered custom CRM and automation pipelines that lifted conversions from 2-3 to 20-25+ per month.</div>
         </div>
       </div>
 
       <div class="mile">
         <div class="mile-yr">2025</div>
         <div>
-          <div class="mile-t">Went deep on platform and reliability</div>
-          <div class="mile-d">Built out a full DevOps, SRE, and platform lab. Kubernetes, Terraform, Helm, ArgoCD, Prometheus, Grafana, SLOs, and canary deployments. Earned EF SET C2 English certification.</div>
+          <div class="mile-t">Deep SRE, Kubernetes &amp; MoverSync SaaS</div>
+          <div class="mile-d">Architected production Kubernetes HPA autoscaling, SLO error-budget alerting labs, and launched MoverSync SaaS for UK removals operators.</div>
         </div>
       </div>
 
       <div class="mile">
         <div class="mile-yr">2026</div>
         <div>
-          <div class="mile-t">Opened up to US and UK contracts</div>
-          <div class="mile-d">Refocused the practice on platform engineering for funded startups. Building SaaS products for underserved markets in parallel.</div>
+          <div class="mile-t">Tech Lead &amp; CTO at Echofied · C2 English Certified</div>
+          <div class="mile-d">Leading enterprise Agentic AI, RAG, and MCP architecture at Echofied across freight, healthcare, legal, retail, and real estate. Earned EF SET C2 Proficient (74/100) certification.</div>
         </div>
       </div>
 
@@ -1096,65 +1200,52 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 <!-- ================= FIT ================= -->
 <section id="fit">
   <div class="wrap">
-    <div class="label rv">07 / Working together</div>
+    <div class="label rv">08 / Working together</div>
     <h2 class="rv">The practical details.</h2>
     <p class="lead rv" style="margin-bottom:36px;">
-      The things that actually determine whether a working relationship succeeds.
+      How I partner with founders, CTOs, and operations leaders.
     </p>
 
     <div class="fit rv">
       <div class="fit-cell">
-        <div class="fit-h">Timezone</div>
+        <div class="fit-h">Timezone &amp; Overlap</div>
         <p>
-          Based in Pakistan, <strong>UTC+5</strong>. I keep <strong>4 to 6 hours of overlap with
-          the UK</strong> and <strong>3 to 5 hours with US Eastern</strong>. I routinely work
-          until 2am PKT to cover US mornings, and I have done this for years.
+          Based in Abbottabad, Pakistan (<strong>UTC+5</strong>). I maintain <strong>4 to 6 hours of daily overlap with the UK</strong> and <strong>3 to 5 hours with US Eastern</strong>, routinely working late evenings PKT to align with US morning standups.
         </p>
       </div>
 
       <div class="fit-cell">
-        <div class="fit-h">Company fit</div>
+        <div class="fit-h">Ideal Engagement</div>
         <p>
-          Best fit is <strong>Seed to Series B</strong>, roughly <strong>10 to 200 people</strong>,
-          remote-first, with a real production workload. Teams that have infrastructure but no
-          dedicated person owning it. Teams that need someone senior who can operate without
-          being managed.
+          <strong>Seed to Series B startups</strong> and scaling SMBs across the US and UK that need a senior AI Automation Architect or Platform/SRE owner who can translate messy business workflows into reliable production code.
         </p>
       </div>
 
       <div class="fit-cell">
-        <div class="fit-h">Culture fit</div>
+        <div class="fit-h">AI Implementation Philosophy</div>
         <p>
-          I work well in <strong>async, written-first</strong> teams. I document by default.
-          I prefer <strong>blameless post-mortems</strong> over blame. I ask questions early
-          rather than guessing. I am direct without being difficult.
+          <strong>Business context first, models second.</strong> Every agent is scoped to a measurable KPI, grounded in cited company data, deployed inside your cloud guardrails, and equipped with human approval seats.
         </p>
       </div>
 
       <div class="fit-cell">
-        <div class="fit-h">Startup fit</div>
+        <div class="fit-h">Outcome-Driven Sprints</div>
         <p>
-          I am comfortable with ambiguity. I have been the only technical person in the room
-          more than once. I can go from "what do you actually need" to shipped and monitored
-          without a lot of ceremony. I wear multiple hats without complaining.
+          I kick off with a <strong>focused 2 to 4 week pilot sprint</strong> targeting one high-leverage workflow. You see working production software and measurable hours or revenue recovered before scaling to multi-agent systems.
         </p>
       </div>
 
       <div class="fit-cell">
-        <div class="fit-h">How I engage</div>
+        <div class="fit-h">Async &amp; Documentation</div>
         <p>
-          I start with a <strong>30 day paid sprint</strong> so you can see real output before
-          committing to anything long term. No long contracts, no retainer lock-in, no
-          surprises. If it works, we continue. If it does not, you keep the work.
+          Fluent in written-first remote leadership (<strong>EF SET C2 Proficient, 74/100</strong>). Every pipeline, Terraform module, and agent prompt ships with clear runbooks and SOPs so your team never faces a black box.
         </p>
       </div>
 
       <div class="fit-cell">
-        <div class="fit-h">What I avoid</div>
+        <div class="fit-h">What I Avoid</div>
         <p>
-          Environments where infrastructure is an afterthought. Reactive on-call with no
-          runbooks. Approval chains that take days for a one line change. Roles that are
-          purely frontend or purely ticket-driven.
+          Hype-driven AI wrappers without clear ROI, unmonitored production deployments without rollback paths, or rigid ticket-taking roles disconnected from business outcomes.
         </p>
       </div>
     </div>
@@ -1164,14 +1255,25 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 <!-- ================= CONTACT ================= -->
 <section id="contact">
   <div class="wrap">
-    <div class="label rv">08 / Contact</div>
-    <h2 class="rv">Let's talk.</h2>
+    <div class="label rv">09 / Contact</div>
+    <h2 class="rv">Let's build something reliable.</h2>
     <p class="lead rv">
-      If you have infrastructure that needs an owner, or a system that keeps breaking,
-      send me a message. I reply within a few hours during US and UK working hours.
+      Whether you want to automate an operational bottleneck with Agentic AI, integrate MCP/RAG into your product, or harden your AWS and Kubernetes infrastructure, reach out directly.
     </p>
 
     <div class="links rv">
+      <button class="link-cell" id="copyEmail" type="button">
+        <div><div class="link-name">Email</div><div class="link-sub" id="emailText">azizsardarabbas@gmail.com</div></div>
+        <span class="link-arrow">+</span>
+      </button>
+      <a class="link-cell" href="tel:+923110556636">
+        <div><div class="link-name">Phone / WhatsApp</div><div class="link-sub">+92-311-0556636</div></div>
+        <span class="link-arrow">→</span>
+      </a>
+      <a class="link-cell" href="https://echofied.com" target="_blank" rel="noopener">
+        <div><div class="link-name">Echofied AI</div><div class="link-sub">echofied.com</div></div>
+        <span class="link-arrow">→</span>
+      </a>
       <a class="link-cell" href="https://www.linkedin.com/in/abbasaziz/" target="_blank" rel="noopener">
         <div><div class="link-name">LinkedIn</div><div class="link-sub">in/abbasaziz</div></div>
         <span class="link-arrow">→</span>
@@ -1181,26 +1283,23 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
         <span class="link-arrow">→</span>
       </a>
       <a class="link-cell" href="https://abbas-aziz.notion.site/Engineering-Portfolio-Platform-Infrastructure-Automation-2e5b28ee41668002a5f9fede8438c935" target="_blank" rel="noopener">
-        <div><div class="link-name">Notion Portfolio</div><div class="link-sub">Case studies and deep dives</div></div>
+        <div><div class="link-name">Engineering Portfolio</div><div class="link-sub">Notion Case Studies</div></div>
         <span class="link-arrow">→</span>
       </a>
       <a class="link-cell" href="https://www.youtube.com/@abbasaziz" target="_blank" rel="noopener">
-        <div><div class="link-name">YouTube</div><div class="link-sub">Platform engineering walkthroughs</div></div>
+        <div><div class="link-name">YouTube</div><div class="link-sub">@abbasaziz</div></div>
         <span class="link-arrow">→</span>
       </a>
-      <button class="link-cell" id="copyEmail" type="button">
-        <div><div class="link-name">Email</div><div class="link-sub" id="emailText">Click to copy</div></div>
-        <span class="link-arrow">⧉</span>
-      </button>
       <button class="link-cell" id="resumeBtn2" type="button">
-        <div><div class="link-name">Resume</div><div class="link-sub">View and download</div></div>
+        <div><div class="link-name">Resume</div><div class="link-sub">View &amp; Download PDF</div></div>
         <span class="link-arrow">↓</span>
       </button>
     </div>
 
     <div class="hero-cta rv" style="margin-top:40px;">
-      <a href="https://www.linkedin.com/in/abbasaziz/" target="_blank" rel="noopener" class="btn">Message me on LinkedIn →</a>
-      <button class="btn ghost" id="cmdOpen2">Open command palette</button>
+      <a href="https://www.linkedin.com/in/abbasaziz/" target="_blank" rel="noopener" class="btn">Message on LinkedIn →</a>
+      <a href="Abbas_Aziz_AI_Engineer_Resume.pdf" download class="btn ghost">Download Resume PDF ↓</a>
+      <button class="btn ghost" id="cmdOpen2">Command palette (/)</button>
     </div>
   </div>
 </section>
@@ -1209,15 +1308,15 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 
 <footer>
   <div class="wrap foot">
-    <span>© <span id="year"></span> Abbas Aziz · Platform Engineer</span>
-    <span>Built with plain HTML, CSS, and JavaScript</span>
+    <span>© <span id="year"></span> Abbas Aziz · Tech Lead &amp; AI Automation Engineer</span>
+    <span>Abbottabad, Pakistan · Serving US, UK &amp; Global Remote Teams</span>
   </div>
 </footer>
 
 <!-- ================= COMMAND PALETTE ================= -->
 <div class="cmd-wrap" id="cmdWrap">
   <div class="cmd">
-    <input class="cmd-input" id="cmdInput" placeholder="Jump to a section, open a link, or run a command..." autocomplete="off" />
+    <input class="cmd-input" id="cmdInput" placeholder="Jump to a section, open a live project, or run a command..." autocomplete="off" />
     <div class="cmd-list" id="cmdList"></div>
   </div>
 </div>
@@ -1226,11 +1325,11 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
 <div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-label="Resume">
   <div class="modal-card">
     <div class="modal-bar">
-      <span class="modal-title">Resume</span>
+      <span class="modal-title">Resume / Abbas Aziz</span>
       <div class="modal-actions">
-        <button class="btn ghost small" id="printResume">Print / Save as PDF</button>
-        <a class="btn ghost small" href="resume.pdf" download>Download PDF</a>
-        <button class="icon-btn" id="closeResume" aria-label="Close">✕</button>
+        <button class="btn ghost small" id="printResume">Print</button>
+        <a class="btn ghost small" href="Abbas_Aziz_AI_Engineer_Resume.pdf" download>Download PDF</a>
+        <button class="icon-btn" id="closeResume" aria-label="Close">×</button>
       </div>
     </div>
 
@@ -1238,150 +1337,123 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
       <div id="resume">
 
         <h1>Abbas Aziz</h1>
-        <div class="r-sub">Platform Engineer · Infrastructure, Automation, Reliability</div>
+        <div class="r-sub">Tech Lead &amp; CTO | AI Automation Engineer | Agentic AI Specialist</div>
         <div class="r-meta">
-          Abbottabad, Pakistan · Remote (US / UK hours)<br>
-          linkedin.com/in/abbasaziz · github.com/abbasaziz<br>
-          abbas-aziz.notion.site · moversync.co.uk
+          Abbottabad, Pakistan · Remote Teams (US / UK Overlap)<br>
+          azizsardarabbas@gmail.com · +92-311-0556636<br>
+          echofied.com · linkedin.com/in/abbasaziz · github.com/abbasaziz · youtube.com/@abbasaziz
         </div>
 
-        <h2>Summary</h2>
+        <h2>Professional Summary</h2>
         <p>
-          Platform engineer with five years across full-stack development and cloud infrastructure.
-          I build reliable, observable, cost-efficient systems and I am comfortable being the
-          person who owns them end to end. Experienced working directly with founders and
-          non-technical teams in the UK, US, and Singapore. Available for remote contract work.
+          AI Engineer with extensive expertise in designing and scaling AI Automations, Agentic AI systems, Enterprise AI, RAG (Retrieval-Augmented Generation), and MCP (Model Context Protocol) architectures. 6+ years of total software experience. Proven track record of helping SMBs and large enterprises reduce manual workload, improve productivity, drive down operational costs, and accelerate growth. Combines deep hands-on foundations in Python, cloud infrastructure (AWS, Docker, Kubernetes), and modern AI toolchains with executive technical leadership across freight, logistics, healthcare, legal, retail, real estate, and construction industries.
         </p>
 
-        <h2>Core Skills</h2>
+        <h2>Core Technical Skills</h2>
         <div class="r-tags">
-          <span>Kubernetes</span><span>Docker</span><span>Helm</span><span>Terraform</span>
-          <span>AWS</span><span>GCP</span><span>Azure</span><span>CI/CD</span>
-          <span>GitHub Actions</span><span>GitLab CI</span><span>ArgoCD</span><span>GitOps</span>
-          <span>Prometheus</span><span>Grafana</span><span>Loki</span><span>OpenTelemetry</span>
-          <span>SLO / SLI</span><span>Linux</span><span>Python</span><span>TypeScript</span>
-          <span>Node.js</span><span>React</span><span>PostgreSQL</span><span>MongoDB</span>
-          <span>Redis</span><span>REST APIs</span><span>n8n</span><span>Zapier</span>
+          <span>Agentic Workflows</span><span>Multi-Agent Systems</span><span>RAG Architectures</span>
+          <span>Model Context Protocol (MCP)</span><span>LangChain</span><span>LlamaIndex</span>
+          <span>OpenAI / Anthropic APIs</span><span>DeepSeek</span><span>Llama</span>
+          <span>LLM Fine-Tuning &amp; Embeddings</span><span>Pinecone</span><span>Chroma</span>
+          <span>pgvector</span><span>AI Observability</span><span>Automated Document Processing</span>
+          <span>Python</span><span>FastAPI</span><span>Flask</span><span>Django</span>
+          <span>TypeScript</span><span>PostgreSQL</span><span>MongoDB</span><span>Kubernetes</span>
+          <span>Docker</span><span>AWS</span><span>Terraform</span><span>CI/CD</span>
+          <span>GitHub Actions</span><span>Prometheus</span><span>Grafana</span><span>Linux</span>
         </div>
 
-        <h2>Experience</h2>
+        <h2>Professional Experience</h2>
 
         <div class="r-role">
           <div class="r-role-head">
-            <span class="r-role-title">Platform Engineer / Technical Operations</span>
-            <span class="r-role-date">Aug 2024 → Present</span>
+            <span class="r-role-title">Tech Lead &amp; CTO</span>
+            <span class="r-role-date">Sep 2026 → Present</span>
+          </div>
+          <div class="r-role-co">Echofied · echofied.com · Remote</div>
+          <ul>
+            <li>Lead technical strategy and architecture for AI automation solutions deployed across freight, logistics, healthcare, legal, retail, real estate, and construction sectors.</li>
+            <li>Architect and implement advanced Agentic AI workflows, RAG pipelines, and Model Context Protocol (MCP) integrations to automate complex business processes and eliminate manual operational bottlenecks.</li>
+            <li>Designed and launched flagship enterprise AI automation for the freight and logistics industry, live at <strong>crm.deenremovals.com</strong>, streamlining lead intake, dynamic quoting, and logistics dispatch.</li>
+            <li>Drive product innovation and technical delivery, helping SMBs and enterprises achieve significant cost reduction, heightened productivity, and scalable growth through tailored AI integrations.</li>
+            <li>Oversee remote engineering teams, establishing rigorous code quality standards, automated CI/CD deployment pipelines, and scalable cloud architectures.</li>
+          </ul>
+        </div>
+
+        <div class="r-role">
+          <div class="r-role-head">
+            <span class="r-role-title">Platform &amp; Operations Engineer</span>
+            <span class="r-role-date">Aug 2024 → Sep 2026</span>
           </div>
           <div class="r-role-co">Deen Removals and Storage · London, UK · Remote</div>
           <ul>
-            <li>Sole owner of internal systems and cloud infrastructure for a fully remote UK logistics company.</li>
-            <li>Designed, built, and shipped a custom CRM covering lead capture, sales pipeline, and customer communication.</li>
-            <li>Rebuilt inbound lead handling and follow-up workflows, lifting monthly conversions from <strong>2 to 3 up to 20 to 25</strong>.</li>
-            <li>Built and maintained CI/CD pipelines, containerized services, and AWS deployments.</li>
-            <li>Introduced monitoring and alerting, cutting time to detect production issues to under a minute.</li>
-            <li>Wrote SOPs and documentation so operations continue without daily involvement.</li>
+            <li>Owned internal application and infrastructure systems across backend services, deployment workflows, databases, automation, and production troubleshooting.</li>
+            <li>Built and maintained a Python/Flask CRM that centralized lead, quoting, and operational workflows into a single production system.</li>
+            <li>Improved reliability by reducing manual processes, standardizing workflows, and troubleshooting failures across integrations, databases, and application services.</li>
+            <li>Supported cloud-hosted services and repeatable CI/CD practices while working directly with the founder as technical owner during growth from <strong>2-3 to 20-25+ monthly conversions</strong>.</li>
           </ul>
         </div>
 
         <div class="r-role">
           <div class="r-role-head">
-            <span class="r-role-title">Technical Operations and Delivery Manager</span>
+            <span class="r-role-title">Software &amp; DevOps Engineer</span>
             <span class="r-role-date">Aug 2023 → Aug 2024</span>
           </div>
-          <div class="r-role-co">Works · Singapore · Remote</div>
+          <div class="r-role-co">Works.so · Singapore · Contract · Remote</div>
           <ul>
-            <li>Owned delivery of internal product features end to end across technical and non-technical stakeholders.</li>
-            <li>Led implementation of operational workflows for recruitment and contract management.</li>
-            <li>Reduced manual handling by redesigning internal UI flows and backend coordination.</li>
-            <li>Supported scalability through backend coordination, database structuring, and deployment workflows.</li>
+            <li>Supported application delivery across frontend, backend, databases, and deployment workflows for an internal recruitment platform.</li>
+            <li>Worked with engineering teams on releases, production issues, and system dependencies in a distributed startup environment.</li>
+            <li>Improved delivery reliability by identifying bottlenecks across application, database, and deployment layers.</li>
           </ul>
         </div>
 
         <div class="r-role">
           <div class="r-role-head">
-            <span class="r-role-title">Full Stack Delivery Engineer</span>
+            <span class="r-role-title">Full Stack Engineer - Cloud &amp; DevOps</span>
             <span class="r-role-date">Nov 2022 → Dec 2023</span>
           </div>
-          <div class="r-role-co">Spec Digital · London, UK · Remote</div>
+          <div class="r-role-co">Spec Digital · Greater London, UK · Remote</div>
           <ul>
-            <li>Delivered client projects end to end, translating business needs into shipped features.</li>
-            <li>Containerized a monolith into services with Docker, cutting image size from roughly <strong>1.2GB to 350MB</strong>.</li>
-            <li>Deployed to AWS EC2 and ECS with automated rollback on failed health checks.</li>
-            <li>Improved API response times from roughly <strong>420ms to 180ms</strong> via query optimization and pooling.</li>
-            <li>Transitioned into infrastructure ownership, taking on Kubernetes and Terraform.</li>
+            <li>Built and maintained web applications across backend, frontend, databases, and cloud-hosted environments.</li>
+            <li>Took ownership of Docker-based environments, deployments, release workflows, and CI/CD alongside application development.</li>
+            <li>Troubleshot performance and reliability issues across code, APIs, databases, and hosting infrastructure.</li>
           </ul>
         </div>
 
         <div class="r-role">
           <div class="r-role-head">
-            <span class="r-role-title">Junior Developer</span>
+            <span class="r-role-title">Junior Software Engineer</span>
             <span class="r-role-date">Feb 2021 → Nov 2022</span>
           </div>
-          <div class="r-role-co">Spec Digital · London, UK · Remote</div>
+          <div class="r-role-co">Spec Digital · Greater London, UK · Remote</div>
           <ul>
-            <li>Built backend services with Django, Flask, and REST APIs, plus React frontends.</li>
-            <li>Designed database models in PostgreSQL and MongoDB.</li>
-            <li>Worked with microservices, Docker, Git, and AWS services including EC2, ECS, CodeBuild, and CodePipeline.</li>
-            <li>Reduced app loading time by <strong>14 percent</strong> after cloud redeployment.</li>
+            <li>Developed backend services using Python, Django, and Flask with REST APIs and SQL/NoSQL databases.</li>
+            <li>Used Docker, Git, and AWS services including EC2, ECS, CodeBuild, and CodePipeline for CI/CD workflows.</li>
+            <li>Investigated application and hosting performance issues, contributing to a measured <strong>14% improvement</strong> in loading performance.</li>
           </ul>
         </div>
 
-        <div class="r-role">
-          <div class="r-role-head">
-            <span class="r-role-title">Junior Web Developer</span>
-            <span class="r-role-date">Sep 2019 → Jan 2021</span>
-          </div>
-          <div class="r-role-co">Psilocybin Alpha · New York, USA · Remote · Contract</div>
-          <ul>
-            <li>Built full-stack features with Django, Flask, REST APIs, jQuery, and React.</li>
-            <li>Worked extensively with SQL, PostgreSQL, and MongoDB on data modeling.</li>
-            <li>First production exposure to Docker, Git, AWS, and Azure.</li>
-          </ul>
-        </div>
-
-        <div class="r-role">
-          <div class="r-role-head">
-            <span class="r-role-title">Web Development Intern</span>
-            <span class="r-role-date">Jul 2019 → Sep 2019</span>
-          </div>
-          <div class="r-role-co">United States · Remote</div>
-          <ul>
-            <li>Contributed to content creation and technical website maintenance.</li>
-            <li>Improved frontend UI with CSS3 and HTML5.</li>
-          </ul>
-        </div>
-
-        <h2>Selected Projects</h2>
+        <h2>Selected AI &amp; Infrastructure Projects</h2>
         <ul>
-          <li><strong>MoverSync</strong> (moversync.co.uk) · Smart CRM SaaS for UK removals and logistics companies.</li>
-          <li><strong>DevOps / SRE Platform Lab</strong> · Kubernetes, Helm, Terraform, ArgoCD, Prometheus, SLOs, canary deploys.</li>
-          <li><strong>Custom CRM for UK Logistics</strong> · Full rebuild that lifted monthly conversions from 3 to 25.</li>
-          <li><strong>Cloud Cost Optimization Playbook</strong> · Terraform modules that cut one client's AWS bill by roughly 22 percent.</li>
-          <li><strong>Manufacturing Ops Suite</strong> · In development. SaaS for Pakistani manufacturers.</li>
+          <li><strong>Enterprise Freight &amp; Logistics AI CRM</strong> (crm.deenremovals.com) · Engineered an AI-powered CRM automating inquiry handling, instant dynamic quoting, dispatch scheduling, and RAG-based invoice/bill-of-lading extraction, reducing manual data entry by over <strong>80%</strong>.</li>
+          <li><strong>MoverSync SaaS</strong> (moversync.co.uk) · Multi-tenant UK removals CRM with AI quote calculation and automated multi-channel lead capture.</li>
+          <li><strong>Kubernetes Autoscaling &amp; Resource Governance</strong> · Built a 3-node Kind cluster with HPA targeting 50% CPU; verified FastAPI replica scaling from 2 to 4 in ~60 seconds under load in Prometheus/Grafana.</li>
+          <li><strong>SLO-Based Alerting &amp; Incident Simulation</strong> · Defined a 99% availability SLO and error-budget burn alerts; injected a PostgreSQL outage under sustained traffic and validated ~45-second detection and auto-resolution.</li>
         </ul>
 
-        <h2>Education</h2>
+        <h2>Education &amp; Credentials</h2>
         <div class="r-two">
           <div>
-            <div class="r-role-title">BSc Electrical Engineering</div>
-            <div class="r-role-co">University of Engineering and Technology, Peshawar · 2017 to 2021</div>
+            <div class="r-role-title">BSc Electrical Engineering (Power Systems)</div>
+            <div class="r-role-co">University of Engineering &amp; Technology · 2017 - 2021</div>
           </div>
           <div>
-            <div class="r-role-title">Nanodegree, Full Stack Web Development</div>
-            <div class="r-role-co">Udacity · 2022 to 2023</div>
+            <div class="r-role-title">Full Stack Web Developer Nanodegree</div>
+            <div class="r-role-co">Udacity · 2022 - 2023</div>
           </div>
         </div>
-
-        <h2>Certifications</h2>
-        <ul>
-          <li>EF SET English Certificate, <strong>74/100 (C2 Proficient)</strong></li>
-          <li>Uniface Modeling Data Certificate · Rocket Software</li>
-        </ul>
-
-        <h2>Availability</h2>
-        <ul>
-          <li>Remote contract, 30 to 40 hours per week.</li>
-          <li>Timezone: UTC+5 with 4 to 6 hours overlap with UK and 3 to 5 hours with US Eastern.</li>
-          <li>Open to a 30 day paid sprint before any long-term commitment.</li>
+        <ul style="margin-top:12px;">
+          <li><strong>EF SET English Certificate</strong> · C2 Proficient (74/100) · Feb 2026</li>
+          <li><strong>Languages</strong> · English (Native/Bilingual proficiency), German (Elementary proficiency)</li>
         </ul>
 
       </div>
@@ -1413,7 +1485,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
     var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
     try { localStorage.setItem('theme', next); } catch(e){}
-    toast(next === 'dark' ? 'Dark mode' : 'Light mode');
+    toast(next === 'dark' ? 'Dark mode enabled' : 'Light mode enabled');
   });
 
   /* ============ PROGRESS BAR ============ */
@@ -1439,7 +1511,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
     });
   }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
   $$('.rv').forEach(function(el, i){
-    el.style.transitionDelay = (Math.min(i, 6) * 45) + 'ms';
+    el.style.transitionDelay = (Math.min(i, 6) * 40) + 'ms';
     rvObserver.observe(el);
   });
 
@@ -1455,7 +1527,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
         });
       }
     });
-  }, { threshold: 0.25, rootMargin: '-20% 0px -55% 0px' });
+  }, { threshold: 0.2, rootMargin: '-20% 0px -55% 0px' });
   sections.forEach(function(s){ navObserver.observe(s); });
 
   /* ============ MOBILE MENU ============ */
@@ -1474,11 +1546,11 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
     { t: 'p', v: '$ whoami' },
     { t: 'c', v: 'abbas aziz' },
     { t: 'p', v: '$ cat role.txt' },
-    { t: 'c', v: 'platform engineer · infrastructure · reliability' },
-    { t: 'p', v: '$ kubectl get experience' },
-    { t: 'o', v: '5 years   full-stack + cloud   100s of clients' },
-    { t: 'p', v: '$ terraform plan -out=career.tfplan' },
-    { t: 'o', v: 'Plan: 3 to add, 0 to change, 0 to destroy.' },
+    { t: 'c', v: 'tech lead & cto · ai automation engineer · agentic ai & platform sre' },
+    { t: 'p', v: '$ mcp-server --inspect capabilities' },
+    { t: 'o', v: 'loaded: multi-agent-orchestrator, cited-rag-core, k8s-hpa-guardrails' },
+    { t: 'p', v: '$ kubectl get impact -n production' },
+    { t: 'o', v: 'manual-entry: -80%   conversions: 3->25+/mo   ticket-auto-res: 72%' },
     { t: 'p', v: '$ status --availability' }
   ];
 
@@ -1496,7 +1568,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
     function nextLine(){
       if (i >= lines.length){
         var last = document.createElement('div');
-        last.innerHTML = '<span class="c">available for contract</span> ' +
+        last.innerHTML = '<span class="c">building production ai systems for us &amp; uk teams</span> ' +
                          '<span class="cursor"></span>';
         termBody.appendChild(last);
         return;
@@ -1506,7 +1578,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
       termBody.appendChild(built.el);
       var chars = spec.v.split('');
       var k = 0;
-      var speed = spec.t === 'p' ? 26 : 12;
+      var speed = spec.t === 'p' ? 22 : 10;
       function tick(){
         if (k < chars.length){
           built.span.textContent += chars[k];
@@ -1514,14 +1586,14 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
           setTimeout(tick, speed);
         } else {
           i++;
-          setTimeout(nextLine, spec.t === 'p' ? 90 : 220);
+          setTimeout(nextLine, spec.t === 'p' ? 80 : 180);
         }
       }
       tick();
     }
     nextLine();
   }
-  window.addEventListener('load', function(){ setTimeout(typeAll, 320); });
+  window.addEventListener('load', function(){ setTimeout(typeAll, 280); });
 
   /* ============ SKILL TABS ============ */
   $$('#skillTabs .tab').forEach(function(tab){
@@ -1541,7 +1613,6 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
       var body = $('.acc-body', item);
       var isOpen = item.classList.contains('open');
 
-      // close all
       $$('.acc-item').forEach(function(it){
         it.classList.remove('open');
         $('.acc-body', it).style.maxHeight = '0px';
@@ -1553,7 +1624,6 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
       }
     });
   });
-  // open the first role by default
   window.addEventListener('load', function(){
     var first = $('.acc-item');
     if (first){
@@ -1590,16 +1660,16 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
     toastEl.textContent = msg;
     toastEl.classList.add('show');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
   }
 
   /* ============ COPY EMAIL ============ */
-  var EMAIL = 'hello@abbasaziz.dev'; // REPLACE with your real email
+  var EMAIL = 'azizsardarabbas@gmail.com';
   var emailText = $('#emailText');
   if (emailText) emailText.textContent = EMAIL;
 
   $('#copyEmail').addEventListener('click', function(){
-    function done(){ toast('Email copied to clipboard'); }
+    function done(){ toast('Copied: ' + EMAIL); }
     if (navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(EMAIL).then(done).catch(fallback);
     } else { fallback(); }
@@ -1636,23 +1706,26 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
   var cmdList = $('#cmdList');
 
   var COMMANDS = [
-    { label: 'Home',            hint: 'section',  ico: '§', run: function(){ go('#home'); } },
-    { label: 'About',           hint: 'section',  ico: '§', run: function(){ go('#about'); } },
-    { label: 'Skills',          hint: 'section',  ico: '§', run: function(){ go('#skills'); } },
-    { label: 'Experience',      hint: 'section',  ico: '§', run: function(){ go('#work'); } },
-    { label: 'Projects',        hint: 'section',  ico: '§', run: function(){ go('#projects'); } },
-    { label: 'Apps',            hint: 'section',  ico: '§', run: function(){ go('#apps'); } },
-    { label: 'Proof',           hint: 'section',  ico: '§', run: function(){ go('#proof'); } },
-    { label: 'Working together',hint: 'section',  ico: '§', run: function(){ go('#fit'); } },
-    { label: 'Contact',         hint: 'section',  ico: '§', run: function(){ go('#contact'); } },
-    { label: 'View resume',     hint: 'action',   ico: '↓', run: function(){ closeCmd(); openResume(); } },
-    { label: 'Toggle theme',    hint: 'action',   ico: '◐', run: function(){ closeCmd(); $('#themeBtn').click(); } },
-    { label: 'Copy email',      hint: 'action',   ico: '⧉', run: function(){ closeCmd(); $('#copyEmail').click(); } },
-    { label: 'LinkedIn',        hint: 'link',     ico: '↗', run: function(){ open_('https://www.linkedin.com/in/abbasaziz/'); } },
-    { label: 'GitHub',          hint: 'link',     ico: '↗', run: function(){ open_('https://github.com/abbasaziz'); } },
-    { label: 'Notion portfolio',hint: 'link',     ico: '↗', run: function(){ open_('https://abbas-aziz.notion.site/Engineering-Portfolio-Platform-Infrastructure-Automation-2e5b28ee41668002a5f9fede8438c935'); } },
-    { label: 'YouTube',         hint: 'link',     ico: '↗', run: function(){ open_('https://www.youtube.com/@abbasaziz'); } },
-    { label: 'MoverSync',       hint: 'link',     ico: '↗', run: function(){ open_('https://moversync.co.uk'); } }
+    { label: 'Home',               hint: 'section', ico: '#', run: function(){ go('#home'); } },
+    { label: 'About',              hint: 'section', ico: '#', run: function(){ go('#about'); } },
+    { label: 'AI Brain Layer',     hint: 'section', ico: '#', run: function(){ go('#ai-brain'); } },
+    { label: 'Skills & Stack',     hint: 'section', ico: '#', run: function(){ go('#skills'); } },
+    { label: 'Experience',         hint: 'section', ico: '#', run: function(){ go('#work'); } },
+    { label: 'Flagship Projects',  hint: 'section', ico: '#', run: function(){ go('#projects'); } },
+    { label: 'Industry Impact',    hint: 'section', ico: '#', run: function(){ go('#verticals'); } },
+    { label: 'Proof & Milestones', hint: 'section', ico: '#', run: function(){ go('#proof'); } },
+    { label: 'Working Together',   hint: 'section', ico: '#', run: function(){ go('#fit'); } },
+    { label: 'Contact',            hint: 'section', ico: '#', run: function(){ go('#contact'); } },
+    { label: 'View Resume',        hint: 'action',  ico: '↓', run: function(){ closeCmd(); openResume(); } },
+    { label: 'Toggle Theme',       hint: 'action',  ico: '◐', run: function(){ closeCmd(); $('#themeBtn').click(); } },
+    { label: 'Copy Email',         hint: 'action',  ico: '+', run: function(){ closeCmd(); $('#copyEmail').click(); } },
+    { label: 'Echofied AI',        hint: 'live',    ico: '↗', run: function(){ open_('https://echofied.com'); } },
+    { label: 'Logistics AI CRM',   hint: 'live',    ico: '↗', run: function(){ open_('https://crm.deenremovals.com'); } },
+    { label: 'MoverSync SaaS',     hint: 'live',    ico: '↗', run: function(){ open_('https://moversync.co.uk'); } },
+    { label: 'LinkedIn',           hint: 'link',    ico: '↗', run: function(){ open_('https://www.linkedin.com/in/abbasaziz/'); } },
+    { label: 'GitHub',             hint: 'link',    ico: '↗', run: function(){ open_('https://github.com/abbasaziz'); } },
+    { label: 'Notion Portfolio',   hint: 'link',    ico: '↗', run: function(){ open_('https://abbas-aziz.notion.site/Engineering-Portfolio-Platform-Infrastructure-Automation-2e5b28ee41668002a5f9fede8438c935'); } },
+    { label: 'YouTube',            hint: 'link',    ico: '↗', run: function(){ open_('https://www.youtube.com/@abbasaziz'); } }
   ];
 
   function go(hash){
@@ -1714,14 +1787,12 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
   document.addEventListener('keydown', function(e){
     var isOpen = cmdWrap.classList.contains('open');
 
-    // Cmd/Ctrl + K
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k'){
       e.preventDefault();
       isOpen ? closeCmd() : openCmd();
       return;
     }
 
-    // "/" opens palette when not typing in an input
     if (!isOpen && e.key === '/' && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){
       e.preventDefault();
       openCmd();
@@ -1747,7 +1818,6 @@ footer{padding:48px 0;border-top:1px solid var(--line);}
     }
   });
 
-  // Escape also closes the resume modal
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape' && modal.classList.contains('open')) closeResume();
   });

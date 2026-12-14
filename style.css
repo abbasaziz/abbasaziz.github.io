@@ -1,28 +1,77 @@
+/* ============================================================
+   ABBAS AZIZ — PORTFOLIO STYLESHEET
+   Four-color system: black, white, grey, deep navy/electric blue
+   ============================================================ */
+
+:root {
+    --bg: #0B0F14;
+    --fg: #F0F2F5;
+    --muted: #8B949E;
+    --line: #1E252E;
+    --surface: #11161C;
+    --accent: #7FB0FF;
+    --accent-solid: #0A2540;
+    --accent-soft: #141E2B;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="light"] {
+    --bg: #FFFFFF;
+    --fg: #0B0F14;
+    --muted: #6B7280;
+    --line: #E6E8EB;
+    --surface: #F7F8FA;
+    --accent: #0A2540;
+    --accent-solid: #0A2540;
+    --accent-soft: #EEF3F9;
+    --shadow: 0 4px 20px rgba(11, 15, 20, 0.06);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 body {
-    padding-top: 20px;
-    background-color: #121212;
-    color: #fff;
+    padding-top: 64px;
+    background-color: var(--bg);
+    color: var(--fg);
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 14.5px;
+    line-height: 1.75;
+    transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .navbar {
-    background-color: #0d6efd;
+    background-color: rgba(11, 15, 20, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
 }
 
 .navbar-brand,
 .navbar-nav .nav-link {
-    color: #fff;
+    color: var(--fg);
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-brand:hover {
+    color: var(--accent);
 }
 
 @media (max-width: 767px) {
     .navbar-collapse {
         position: fixed;
-        top: 50px;
+        top: 56px;
         right: -100%;
         bottom: auto;
         left: auto;
-        width: 150px;
-        background-color: #f8f9fa;
-        transition: right 0.3s ease-in-out;
+        width: 220px;
+        background-color: var(--surface);
+        border: 1px solid var(--line);
+        padding: 16px;
+        transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         z-index: 1000;
     }
 
@@ -32,60 +81,88 @@ body {
 
     .navbar-toggler {
         margin-left: auto;
-        z-index: 1001; /* Add this line to ensure the button remains on top */
+        z-index: 1001;
+        border-color: var(--line);
     }
 }
 
 .jumbotron {
-    background-color: #0d6efd;
-    color: #fff;
-    padding: 100px 0;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--line);
+    color: var(--fg);
+    padding: 96px 0;
 }
 
 #projects h2 {
-    color: #0d6efd;
+    color: var(--accent);
+    letter-spacing: -0.03em;
 }
 
 .card {
-    background-color: #1c1c1c;
-    color: #fff;
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    color: var(--fg);
     margin-bottom: 20px;
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow);
 }
 
 .card-title {
-    color: #fff;
+    color: var(--fg);
+    font-weight: 500;
 }
 
 .card-text {
-    color: #a0a0a0;
+    color: var(--muted);
+    font-size: 13px;
 }
 
 .btn-primary {
-    background-color: #0d6efd;
-    border-color: #0d6efd;
+    background-color: var(--accent-solid);
+    border-color: var(--accent-solid);
+    color: #FFFFFF;
+    font-size: 13px;
+    border-radius: 2px;
+    transition: all 0.2s ease;
 }
 
 .btn-primary:hover {
-    background-color: #0b5ed7;
-    border-color: #0b5ed7;
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #0B0F14;
+    transform: translateY(-1px);
 }
 
 .btn-secondary {
-    background-color: #6c757d;
-    border-color: #6c757d;
+    background-color: transparent;
+    border: 1px solid var(--line);
+    color: var(--fg);
+    font-size: 13px;
+    border-radius: 2px;
+    transition: all 0.2s ease;
 }
 
 .btn-secondary:hover {
-    background-color: #5a6268;
-    border-color: #5a6268;
+    background-color: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-1px);
 }
 
 #contact {
-    margin-bottom: 100px;
+    margin-bottom: 80px;
 }
 
 footer {
-    background-color: #1c1c1c;
-    color: #a0a0a0;
-    padding: 10px 0;
+    background-color: var(--surface);
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12px;
+    padding: 24px 0;
 }
